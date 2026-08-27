@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updatedAt": "2026-08-27T20:17:00Z",
+  "updatedAt": "2026-08-27T21:15:00Z",
   "evalBarWidthWatch": 10,
   "evalBarWidthPhone": 12,
   "circularMaxGames": 3,
-  "circularInset": 0.2,
+  "circularInset": 0.08,
   "circularNameChars": 7,
   "circularEvalChars": 4,
   "circularBarHeight": 8,
@@ -13,7 +13,7 @@
   "circularFontSize": 10,
   "playerRowHeightWatch": 18,
   "playerRowHeightPhone": 36,
-  "nameSizeWatch": 12,
+  "nameSizeWatch": 11,
   "nameSizePhone": 13,
   "captionSizeWatch": 11,
   "captionSizePhone": 12,
@@ -37,5 +37,5 @@
   "widgetShowHeader": true,
   "widgetShowClocks": true,
   "widgetCompact": true,
-  "listShowFullNames": true
+  "listShowFullNames": false
 }
